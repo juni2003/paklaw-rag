@@ -1,0 +1,361 @@
+{
+ "n_questions": 25,
+ "top_k": 5,
+ "hit_rate_at_k": 0.96,
+ "answer_correctness_keyword_proxy": 0.96,
+ "mean_retrieval_ms": 926.6,
+ "mean_total_ms": 926.7,
+ "mode": "extractive-fallback",
+ "cost_usd": 0.0,
+ "rows": [
+  {
+   "question": "What is the State religion of Pakistan?",
+   "gold_article": "2",
+   "retrieved_articles": [
+    "1",
+    "2",
+    "266",
+    "39",
+    "7"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 22246.2
+  },
+  {
+   "question": "Can a person be deprived of life or liberty without following the law?",
+   "gold_article": "9",
+   "retrieved_articles": [
+    "10",
+    "13",
+    "8",
+    "9"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 44.5
+  },
+  {
+   "question": "Within how many hours must an arrested person be produced before a magistrate?",
+   "gold_article": "10",
+   "retrieved_articles": [
+    "10",
+    "199"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 76.2
+  },
+  {
+   "question": "What is the minimum age for a child to work in a factory or mine?",
+   "gold_article": "11",
+   "retrieved_articles": [
+    "11",
+    "18",
+    "25A",
+    "37"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 13.8
+  },
+  {
+   "question": "Is a person allowed to be tortured to extract evidence?",
+   "gold_article": "14",
+   "retrieved_articles": [
+    "10",
+    "13",
+    "14",
+    "203D",
+    "66"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 11.3
+  },
+  {
+   "question": "Do citizens have freedom of movement throughout Pakistan?",
+   "gold_article": "15",
+   "retrieved_articles": [
+    "15",
+    "17",
+    "19",
+    "23",
+    "4"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 78.2
+  },
+  {
+   "question": "Can citizens assemble peacefully without arms?",
+   "gold_article": "16",
+   "retrieved_articles": [
+    "16",
+    "256",
+    "270",
+    "58",
+    "89"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 106.4
+  },
+  {
+   "question": "Do citizens have the right to form associations and political parties?",
+   "gold_article": "17",
+   "retrieved_articles": [
+    "16",
+    "17",
+    "20",
+    "222"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 92.1
+  },
+  {
+   "question": "What does the Constitution say about freedom of speech and freedom of the press?",
+   "gold_article": "19",
+   "retrieved_articles": [
+    "14",
+    "19",
+    "19A",
+    "66",
+    "9"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 12.6
+  },
+  {
+   "question": "Do citizens have a right to access information on matters of public importance?",
+   "gold_article": "19A",
+   "retrieved_articles": [
+    "10",
+    "14",
+    "19",
+    "19A",
+    "57"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 10.7
+  },
+  {
+   "question": "Can a student be forced to receive religious instruction of a religion other than their own?",
+   "gold_article": "22",
+   "retrieved_articles": [
+    "21",
+    "22",
+    "25A"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 78.9
+  },
+  {
+   "question": "Are all citizens equal before the law?",
+   "gold_article": "25",
+   "retrieved_articles": [
+    "16",
+    "20",
+    "25",
+    "268",
+    "9"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 9.0
+  },
+  {
+   "question": "From what age is the State required to provide free and compulsory education?",
+   "gold_article": "25A",
+   "retrieved_articles": [
+    "11",
+    "22",
+    "24",
+    "25A",
+    "37"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 9.3
+  },
+  {
+   "question": "What is the minimum age to be elected President of Pakistan?",
+   "gold_article": "41",
+   "retrieved_articles": [
+    "106",
+    "41",
+    "51",
+    "62"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 73.9
+  },
+  {
+   "question": "How long is the term of office of the President?",
+   "gold_article": "44",
+   "retrieved_articles": [
+    "175I",
+    "272",
+    "41",
+    "44"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 9.7
+  },
+  {
+   "question": "How many seats are there in the National Assembly?",
+   "gold_article": "51",
+   "retrieved_articles": [
+    "106",
+    "51"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 10.6
+  },
+  {
+   "question": "What is the minimum age to be elected to the National Assembly?",
+   "gold_article": "62",
+   "retrieved_articles": [
+    "224",
+    "271",
+    "51",
+    "62"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 9.5
+  },
+  {
+   "question": "Who is the chief executive of the Federation?",
+   "gold_article": "90",
+   "retrieved_articles": [
+    "173",
+    "220",
+    "242",
+    "90"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 73.8
+  },
+  {
+   "question": "What is the minimum age to be appointed Governor of a Province?",
+   "gold_article": "101",
+   "retrieved_articles": [
+    "101",
+    "105",
+    "129",
+    "132",
+    "250"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 10.4
+  },
+  {
+   "question": "What is the Council of Common Interests and who chairs it?",
+   "gold_article": "153",
+   "retrieved_articles": [
+    "153",
+    "156",
+    "157",
+    "209"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 8.8
+  },
+  {
+   "question": "How often must the President constitute a National Finance Commission?",
+   "gold_article": "160",
+   "retrieved_articles": [
+    "156",
+    "160"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 8.1
+  },
+  {
+   "question": "What is the maximum age for appointment as Chief Election Commissioner?",
+   "gold_article": "213",
+   "retrieved_articles": [
+    "213",
+    "215",
+    "218",
+    "221"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 77.0
+  },
+  {
+   "question": "Can any law be enacted that is repugnant to the Injunctions of Islam?",
+   "gold_article": "227",
+   "retrieved_articles": [
+    "203D",
+    "230"
+   ],
+   "hit": false,
+   "correct": false,
+   "mode": "extractive-fallback",
+   "total_ms": 10.9
+  },
+  {
+   "question": "What majority is needed in each House to pass a Bill amending the Constitution?",
+   "gold_article": "239",
+   "retrieved_articles": [
+    "239",
+    "70"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 9.1
+  },
+  {
+   "question": "What is the national language of Pakistan?",
+   "gold_article": "251",
+   "retrieved_articles": [
+    "1",
+    "2",
+    "251",
+    "266",
+    "50"
+   ],
+   "hit": true,
+   "correct": true,
+   "mode": "extractive-fallback",
+   "total_ms": 75.5
+  }
+ ]
+}
